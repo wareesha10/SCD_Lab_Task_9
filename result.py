@@ -1,6 +1,18 @@
-def print_result(name, m1, m2, m3):
-    total = m1 + m2 + m3
-    avg = total / 3
+def Name(name):
+    return name
+
+def Total(marks1, marks2, marks3):
+    total = marks1 + marks2 + marks3
+    return total
+
+def Average(marks1, marks2, marks3):
+    avg = (marks1 + marks2 + marks3) / 3
+    return avg
+   
+def Grade(name, marks1, marks2, marks3):
+    total = Total(marks1, marks2, marks3)
+    avg = Average(marks1, marks2, marks3)
+    
     if avg >= 80:
         g = "A"
     elif avg >= 70:
@@ -13,4 +25,5 @@ def print_result(name, m1, m2, m3):
     print("Total:", total)
     print("Average:", avg)
     print("Grade:", g)
-print("Resul Report:", print_result("Ali", 80, 70, 90))
+
+Grade("Ali", 80, 70, 90)
